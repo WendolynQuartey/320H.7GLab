@@ -18,14 +18,14 @@ function App() {
 
       setMovie(data);
     }
-    catch (event) {
-      console.error(event)
+    catch (error) {
+      console.error(error)
     }
   };
 
   useEffect(() => {
     getMovie(movie)
-  });
+  }, []);
 
   return (
     <div className="App">
